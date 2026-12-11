@@ -1,0 +1,99 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.lyphmods.core",
+    "module": "lyph_core-fabric",
+    "version": "0.1.0+26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "lyph_core-fabric-0.1.0+26.3.jar",
+          "url": "lyph_core-fabric-0.1.0+26.3.jar",
+          "size": 74496,
+          "sha512": "cef927db8547d6a5659804ee1cf1c6af7f5285cff17bfd9c40a8464a8f2438eaac6975eef9ceee89f82469e84209815dab993cd019c2796bce2f3140d765e584",
+          "sha256": "09872f7af9bd4e275785c12eb932293815b3ef5d2f0c90c3aa7c17035f755b88",
+          "sha1": "0d10618cf8b80308a4c58f47b50dd0e246a776f2",
+          "md5": "abcbda91ec1e00484a963c0db71dbe01"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.169.0+26.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lyph_core-fabric-0.1.0+26.3.jar",
+          "url": "lyph_core-fabric-0.1.0+26.3.jar",
+          "size": 74496,
+          "sha512": "cef927db8547d6a5659804ee1cf1c6af7f5285cff17bfd9c40a8464a8f2438eaac6975eef9ceee89f82469e84209815dab993cd019c2796bce2f3140d765e584",
+          "sha256": "09872f7af9bd4e275785c12eb932293815b3ef5d2f0c90c3aa7c17035f755b88",
+          "sha1": "0d10618cf8b80308a4c58f47b50dd0e246a776f2",
+          "md5": "abcbda91ec1e00484a963c0db71dbe01"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "fabric",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lyph_core-fabric-0.1.0+26.3-sources.jar",
+          "url": "lyph_core-fabric-0.1.0+26.3-sources.jar",
+          "size": 33564,
+          "sha512": "b121076341f97a6738be2db99c8ac1d3aa116408184f840c78cc791f49dc2c89d996471b4bf2f0832a18103b989a369e5b2c41b59de9caf6e3a2a5f584c43807",
+          "sha256": "39ed1b640d917a36c905fa825ddde6ff4b5019696835d09670185cf4cb865de7",
+          "sha1": "a1f19022e96682ab3353d51ec68b7e27301b19f9",
+          "md5": "ba3a1c816c594f95763821f51cd6594d"
+        }
+      ]
+    }
+  ]
+}
