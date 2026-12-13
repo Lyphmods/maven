@@ -1,0 +1,83 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.lyphmods.core",
+    "module": "lyph_core-common",
+    "version": "0.1.1+26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "lyph_core-common-0.1.1+26.3.jar",
+          "url": "lyph_core-common-0.1.1+26.3.jar",
+          "size": 67900,
+          "sha512": "a90110d993a4624a9898281bbe1b6f5da38732192e279c4297b62fd1978cd5528cad15fbbff860821308850870d262da9605fafd41defc89c89c2dab2f4ce48b",
+          "sha256": "ba0a87de17ace619c795888ad268d037de3a7e9d0341b3700c36dd4a419eaee1",
+          "sha1": "4d75ab16e3249928299d304a6a85b6f14d50dc1c",
+          "md5": "0c85a9fa2a5005ec7407ebdb03534913"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lyph_core-common-0.1.1+26.3.jar",
+          "url": "lyph_core-common-0.1.1+26.3.jar",
+          "size": 67900,
+          "sha512": "a90110d993a4624a9898281bbe1b6f5da38732192e279c4297b62fd1978cd5528cad15fbbff860821308850870d262da9605fafd41defc89c89c2dab2f4ce48b",
+          "sha256": "ba0a87de17ace619c795888ad268d037de3a7e9d0341b3700c36dd4a419eaee1",
+          "sha1": "4d75ab16e3249928299d304a6a85b6f14d50dc1c",
+          "md5": "0c85a9fa2a5005ec7407ebdb03534913"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "common",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lyph_core-common-0.1.1+26.3-sources.jar",
+          "url": "lyph_core-common-0.1.1+26.3-sources.jar",
+          "size": 31239,
+          "sha512": "92ebccf3ba1f9c89d9bda69514f0ba557366914eb9831a3c4e7f8b3bb892450ceab9ebdcdd5ec0855ab9d566d52e29c3f0b4b84af65771a5d434a3cfbeb3a7f7",
+          "sha256": "3ae16e4b5c28e6f7c7c8d019dcba0ff86418513571aab98f89f10aebbb049f43",
+          "sha1": "639e404763c9d671de9372a4c93672e4902f9d59",
+          "md5": "39eecf875e402b1a43e23658860e6a86"
+        }
+      ]
+    }
+  ]
+}

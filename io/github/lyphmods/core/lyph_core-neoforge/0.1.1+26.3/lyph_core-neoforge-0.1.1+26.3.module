@@ -1,0 +1,83 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.lyphmods.core",
+    "module": "lyph_core-neoforge",
+    "version": "0.1.1+26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "lyph_core-neoforge-0.1.1+26.3.jar",
+          "url": "lyph_core-neoforge-0.1.1+26.3.jar",
+          "size": 74365,
+          "sha512": "063c686bb7285633d1e293243ee7cecf43e83ae38fa936be404bdd1d1d811d61a564a132be1680cdfc817f7b0ae32cae2b755d40d3fc780839bd8af7ee13bee7",
+          "sha256": "668b23062beb3efbce2192ad121cae58d24c6bf71ab61c34e98dcbcae1e38feb",
+          "sha1": "4382df065d0e75b4fe4f1ba4a85c2c64781d3eaa",
+          "md5": "e30f087c7518946ca142c80b95350ee1"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lyph_core-neoforge-0.1.1+26.3.jar",
+          "url": "lyph_core-neoforge-0.1.1+26.3.jar",
+          "size": 74365,
+          "sha512": "063c686bb7285633d1e293243ee7cecf43e83ae38fa936be404bdd1d1d811d61a564a132be1680cdfc817f7b0ae32cae2b755d40d3fc780839bd8af7ee13bee7",
+          "sha256": "668b23062beb3efbce2192ad121cae58d24c6bf71ab61c34e98dcbcae1e38feb",
+          "sha1": "4382df065d0e75b4fe4f1ba4a85c2c64781d3eaa",
+          "md5": "e30f087c7518946ca142c80b95350ee1"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "io.github.mcgradleconventions.loader": "neoforge",
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "lyph_core-neoforge-0.1.1+26.3-sources.jar",
+          "url": "lyph_core-neoforge-0.1.1+26.3-sources.jar",
+          "size": 34151,
+          "sha512": "2938cca5d5d16eee097641c01f6124d3c6ef6da2d7c2b88b74859ebb51e3c07226425249f6f005aeb3a13b2d306ef4189453a9390f3b6d7efcd5a24107d940c5",
+          "sha256": "b60a08618a34a862cd237a68b20ed4f474d83059b1aa4c56e4fcf19a74429f47",
+          "sha1": "7d8a6444c91fa2b43c5896a805b6472fcf989eee",
+          "md5": "64eb3e69baa1aa0f69daaf0970f5b83e"
+        }
+      ]
+    }
+  ]
+}
